@@ -445,7 +445,6 @@ elementos del escenario, de su posición, de cómo van a interactuar con
 nuestro personaje y con los enemigos, y finalmente, de los tamaños
 reales del mapa.
 
-Imagen 19.
 
 Imagen 19.
 
