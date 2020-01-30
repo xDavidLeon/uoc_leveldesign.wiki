@@ -12,12 +12,20 @@
 -   **5. [Juego de análisis](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aac13)**
     -   5.1. [Conclusiones del análisis](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aac13c84)
 
-### 1.Funciones de un diseñador de niveles
+### 1. Funciones de un diseñador de niveles
 
-Si buscamos en Wikipedia qué es el diseño de niveles, obtenemos esta descripción:
+Si buscamos en Wikipedia qué es el diseño de niveles, obtenemos esta
+descripción:
 
-> «**Diseño de niveles**, **diseño de entornos****o****mapeo del juego** es una disciplina del desarrollo de videojuegos involucrado en la creación de los niveles de los videojuegos ---lugares, escenarios o misiones. Esto se hace normalmente usando un editor de niveles, una herramienta de desarrollo de juegos diseñada para la construcción de los niveles; sin embargo, algunos juegos presentan herramientas de edición de niveles incorporadas. El diseño de niveles es a la vez tanto un proceso artístico como técnico.»
->
+> «**Diseño de niveles**, **diseño de entornos o mapeo del juego** es
+> una disciplina del desarrollo de videojuegos involucrado en la
+> creación de los niveles de los videojuegos ---lugares, escenarios o
+> misiones. Esto se hace normalmente usando un editor de niveles, una
+> herramienta de desarrollo de juegos diseñada para la construcción de
+> los niveles; sin embargo, algunos juegos presentan herramientas de
+> edición de niveles incorporadas. El diseño de niveles es a la vez
+> tanto un proceso artístico como técnico».
+
 > Fuente: Wikipedia <https://es.wikipedia.org/wiki/Dise%C3%B1o_de_niveles>
 
 Con esta definición, podemos tener una idea clara de la función principal de un diseñador de niveles, que no es otra que montar los escenarios donde el jugador podrá interactuar con el videojuego que estamos desarrollando. Esto que parece tan sencillo y que no deja de ser algo obvio, como su nombre indica, entraña muchos detalles de gran importancia que pueden llevar a un videojuego a ser muy bueno o a ser un auténtico fracaso.
