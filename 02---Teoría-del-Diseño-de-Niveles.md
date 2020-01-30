@@ -446,15 +446,15 @@ jugadores.
     ninguna pista de nada; simplemente hay un 50% de posibilidades de
     acertar.
 
-Esta situación que acabamos de describir en el párrafo anterior, la
-podemos encontrar en algunos juegos y puede llegar a frustrar a los
-usuarios. El jugador no tiene ninguna habilidad para elegir el camino
-correcto; es puramente suerte, y hay usuarios a los que esto no les
-gusta, lo que podría provocar que abandonasen el juego.
+    Esta situación que acabamos de describir en el párrafo anterior, la
+    podemos encontrar en algunos juegos y puede llegar a frustrar a los
+    usuarios. El jugador no tiene ninguna habilidad para elegir el camino
+    correcto; es puramente suerte, y hay usuarios a los que esto no les
+    gusta, lo que podría provocar que abandonasen el juego.
 
-Como ya hemos dicho anteriormente, el usuario debería poder terminar
-nuestro nivel sin perder ninguna vida, ni siquiera tener un rasguño si
-su habilidad es muy buena.
+    Como ya hemos dicho anteriormente, el usuario debería poder terminar
+    nuestro nivel sin perder ninguna vida, ni siquiera tener un rasguño si
+    su habilidad es muy buena.
 
 -   **Indicar al usuario el camino seguro**. Hay que indicar al usuario
     el camino que ha de seguir o cómo puede llegar a una zona segura
