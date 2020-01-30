@@ -19,8 +19,8 @@ descripción:
 
 > «**Diseño de niveles**, **diseño de entornos o mapeo del juego** es
 > una disciplina del desarrollo de videojuegos involucrado en la
-> creación de los niveles de los videojuegos ---lugares, escenarios o
-> misiones. Esto se hace normalmente usando un editor de niveles, una
+> creación de los niveles de los videojuegos (lugares, escenarios o
+> misiones). Esto se hace normalmente usando un editor de niveles, una
 > herramienta de desarrollo de juegos diseñada para la construcción de
 > los niveles; sin embargo, algunos juegos presentan herramientas de
 > edición de niveles incorporadas. El diseño de niveles es a la vez
