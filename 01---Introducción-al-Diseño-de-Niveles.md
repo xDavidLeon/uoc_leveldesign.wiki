@@ -500,9 +500,7 @@ grandes clásicos de la historia de los videojuegos.
 
 Vamos a analizarlo:
 
--   **Menú principal**
-
-Solamente podemos escoger un jugador o dos jugadores para empezar la
+-   **Menú principal**. Solamente podemos escoger un jugador o dos jugadores para empezar la
 partida. No podemos hacer nada más.
 
 Imagen 22.
@@ -510,9 +508,7 @@ Imagen 22.
 ![Imagen 22. ](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_023.jpg)
 
 
--   **Inicio de la partida**
-
-Aquí vemos a Mario completamente solo, sin ningún objeto ni ningún texto
+-   **Inicio de la partida**. Aquí vemos a Mario completamente solo, sin ningún objeto ni ningún texto
 de ayuda, únicamente el fondo del escenario. ¿Cómo saben los usuarios lo
 que deben hacer? La primera pista que tenemos es que Mario mira hacia la
 derecha, y la segunda es que está situado en la parte izquierda de la
@@ -531,9 +527,7 @@ Imagen 24.
 
 ![Imagen 24.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_025.jpg)
 
--   **Primer enemigo**
-
-Avanzamos un poco y nos encontramos con dos elementos nuevos. Uno es un
+-   **Primer enemigo**. Avanzamos un poco y nos encontramos con dos elementos nuevos. Uno es un
 interrogante que parpadea, bien contrastado con el fondo, que nos está
 diciendo que debemos hacer algo con él. Y el otro es un enemigo que sale
 por el lado derecho de la pantalla.
@@ -559,9 +553,7 @@ Imagen 27.
 ![Imagen 27.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_028.jpg)
 
 
--   **El interrogante**
-
-Seguramente con anterioridad hemos descubierto que nuestro personaje
+-   **El interrogante**. Seguramente con anterioridad hemos descubierto que nuestro personaje
 debe saltar para no morir con el enemigo.
 
 De este modo, es fácil ahora adivinar que hay que saltar para tocar el
@@ -592,9 +584,7 @@ Imagen 29.
 ![Imagen 29.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_030.jpg)
 
 
--   **Saltar**
-
-Ya hemos aprendido a saltar con el botón de salto, pero faltaba una cosa
+-   **Saltar**. Ya hemos aprendido a saltar con el botón de salto, pero faltaba una cosa
 en la que quizá los usuarios aún no se habían fijado.
 
 Si dejamos más o menos tiempo pulsado el botón de salto, nuestro
@@ -610,9 +600,7 @@ Imagen 30.
 
 ![Imagen 30.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_031.jpg)
 
--   **Flor y estrella**
-
-Seguimos con el nivel y en uno de los interrogantes nos aparece una flor
+-   **Flor y estrella**. Seguimos con el nivel y en uno de los interrogantes nos aparece una flor
 parpadeante. Al cogerla, Mario se viste con un traje distinto.
 Aparentemente es igual que antes, pero tenemos aún un botón del mando
 que no sabemos qué hace. Lo pulsamos y «bingo»: con este traje Mario
@@ -636,9 +624,7 @@ Imagen 32.
 
 ![Imagen 32.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_033.jpg)
 
--   **Final**
-
-Al final del nivel, deberemos colgarnos en una bandera. Conseguiremos
+-   **Final**. Al final del nivel, deberemos colgarnos en una bandera. Conseguiremos
 más puntuación saltando más arriba.
 
 Imagen 33.
