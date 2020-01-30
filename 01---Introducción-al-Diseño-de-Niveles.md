@@ -514,9 +514,9 @@ que deben hacer? La primera pista que tenemos es que Mario mira hacia la
 derecha, y la segunda es que está situado en la parte izquierda de la
 pantalla, lo que deja mucho espacio vacío a su derecha.
 
-Al avanzar los primeros pasos con Mario, vemos cómo la cámara se
-desplaza de izquierda a derecha siguiendo al personaje. Esto nos hace
-deducir que lo primero que hay que hacer es avanzar hacia la derecha y
+    Al avanzar los primeros pasos con Mario, vemos cómo la cámara se
+    desplaza de izquierda a derecha siguiendo al personaje. Esto nos hace
+    deducir que lo primero que hay que hacer es avanzar hacia la derecha y
 que este será nuestro principal objetivo durante el juego.
 
 Imagen 23.
@@ -532,13 +532,13 @@ interrogante que parpadea, bien contrastado con el fondo, que nos está
 diciendo que debemos hacer algo con él. Y el otro es un enemigo que sale
 por el lado derecho de la pantalla.
 
-¿Por qué sabemos que es un enemigo? Primero porque viene directo hacia
-nosotros, y segundo por esas cejas de malo que tiene.
+    ¿Por qué sabemos que es un enemigo? Primero porque viene directo hacia
+    nosotros, y segundo por esas cejas de malo que tiene.
 
-¿Cómo enfrentarnos a él? Si lo tocamos, descubriremos que perdemos una
-vida y que hay que volver a empezar, de manera que deberemos hallar otro
-método para derrotarlo. Aquí es donde descubriremos el salto, si es que
-no lo habíamos hecho antes con el interrogante que parpadea.
+    ¿Cómo enfrentarnos a él? Si lo tocamos, descubriremos que perdemos una
+    vida y que hay que volver a empezar, de manera que deberemos hallar otro
+    método para derrotarlo. Aquí es donde descubriremos el salto, si es que
+    no lo habíamos hecho antes con el interrogante que parpadea.
 
 Imagen 25.
 
@@ -556,23 +556,23 @@ Imagen 27.
 -   **El interrogante**. Seguramente con anterioridad hemos descubierto que nuestro personaje
 debe saltar para no morir con el enemigo.
 
-De este modo, es fácil ahora adivinar que hay que saltar para tocar el
-interrogante que parpadea y descubrir qué es lo que esconde.
+    De este modo, es fácil ahora adivinar que hay que saltar para tocar el
+    interrogante que parpadea y descubrir qué es lo que esconde.
 
-El primer interrogante esconde una moneda; vemos que sube el contador de
-monedas. Y en el segundo interrogante aparece un champiñón. ¿Será bueno
-o malo?
+    El primer interrogante esconde una moneda; vemos que sube el contador de
+    monedas. Y en el segundo interrogante aparece un champiñón. ¿Será bueno
+    o malo?
 
-El aspecto del champiñón no nos hace pensar que sea malo (no tiene las
-cejas que tenía el anterior enemigo, por ejemplo). Además, cuando sale,
-avanza en la misma dirección que Mario, y los diseñadores casi obligan
-al jugador a cogerlo, ya que cae, rebota en la tubería y va hacia él. De
-esta manera, podemos deducir que será algo bueno cogerlo.
+    El aspecto del champiñón no nos hace pensar que sea malo (no tiene las
+    cejas que tenía el anterior enemigo, por ejemplo). Además, cuando sale,
+    avanza en la misma dirección que Mario, y los diseñadores casi obligan
+    al jugador a cogerlo, ya que cae, rebota en la tubería y va hacia él. De
+    esta manera, podemos deducir que será algo bueno cogerlo.
 
-Y efectivamente, vemos cómo después de coger el champiñón nos han dado
-puntos. Y además, nuestro protagonista se ha convertido en un personaje
-más grande, lo que posteriormente descubriremos que sirve para no perder
-la vida la primera vez que lo toque un enemigo.
+    Y efectivamente, vemos cómo después de coger el champiñón nos han dado
+    puntos. Y además, nuestro protagonista se ha convertido en un personaje
+    más grande, lo que posteriormente descubriremos que sirve para no perder
+    la vida la primera vez que lo toque un enemigo.
 
 Imagen 28.
 
@@ -585,16 +585,16 @@ Imagen 29.
 
 
 -   **Saltar**. Ya hemos aprendido a saltar con el botón de salto, pero faltaba una cosa
-en la que quizá los usuarios aún no se habían fijado.
+    en la que quizá los usuarios aún no se habían fijado.
 
-Si dejamos más o menos tiempo pulsado el botón de salto, nuestro
-personaje puede saltar más o menos distancia.
+    Si dejamos más o menos tiempo pulsado el botón de salto, nuestro
+    personaje puede saltar más o menos distancia.
 
-¿Cómo puede el usuario darse cuenta de esto?
+    ¿Cómo puede el usuario darse cuenta de esto?
 
-Poniendo dos tuberías características del juego una más alta que la
-otra. De este modo, el jugador debe encontrar y darse cuenta de que
-manteniendo el botón más tiempo pulsado, Mario salta más alto.
+    Poniendo dos tuberías características del juego una más alta que la
+    otra. De este modo, el jugador debe encontrar y darse cuenta de que
+    manteniendo el botón más tiempo pulsado, Mario salta más alto.
 
 Imagen 30.
 
@@ -606,15 +606,15 @@ Aparentemente es igual que antes, pero tenemos aún un botón del mando
 que no sabemos qué hace. Lo pulsamos y «bingo»: con este traje Mario
 lanza bolas de fuego.
 
-Un poco más adelante, nos aparece una estrella. ¿Cómo podemos saber que
-nos hace invencibles por un tiempo?
+    Un poco más adelante, nos aparece una estrella. ¿Cómo podemos saber que
+    nos hace invencibles por un tiempo?
 
-Al cogerla, Mario empieza a parpadear y cambia la música del juego, lo
-que significa que este *power up* que acabamos de recoger tiene un
-tiempo limitado. Y nos vienen enseguida dos enemigos de frente; al
-saltar por encima del primero, vemos cómo se muere de forma distinta a
-la habitual, y el segundo es probable que nos toque y veamos cómo muere
-solamente con tocarnos. Así deducimos que somos invencibles.
+    Al cogerla, Mario empieza a parpadear y cambia la música del juego, lo
+    que significa que este *power up* que acabamos de recoger tiene un
+    tiempo limitado. Y nos vienen enseguida dos enemigos de frente; al
+    saltar por encima del primero, vemos cómo se muere de forma distinta a
+    la habitual, y el segundo es probable que nos toque y veamos cómo muere
+    solamente con tocarnos. Así deducimos que somos invencibles.
 
 Imagen 31.
 
