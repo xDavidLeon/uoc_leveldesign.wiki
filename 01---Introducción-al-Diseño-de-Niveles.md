@@ -448,6 +448,7 @@ reales del mapa.
 Imagen 19.
 
 ![Fuente: http://www.gamasutra.com/db_area/images/blog/225061/exemple.jpg]
+(http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_020.jpg)
 
 En este ejemplo, vemos cómo podemos representar una silla en el
 escenario (no hace falta detallarla; con saber el tamaño que ocupará es
