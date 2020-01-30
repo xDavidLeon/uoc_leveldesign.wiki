@@ -93,7 +93,7 @@ Fuente: <http://www.fsgamer.com/como-trabaja-un-disenador-de-niveles-20140807.h
 > ánimo, él creía que era un soldado y le acaba de recordar que esto es
 > solo un juego de mierda. ¡Mira, sin manos! ¡Magia pura!».
 >
-> Szymon Barchan,* level designer* en People Can Fly.
+> Szymon Barchan, *level designer* en People Can Fly.
 
 Imagen 2.
 
@@ -120,9 +120,9 @@ delante. Además, a este usuario le debe suponer un reto, y al mismo
 tiempo, ese reto ha de ser lo suficientemente divertido como para seguir
 con el juego.
 
-Como hemos dicho anteriormente, las dos cosas no son fáciles de
-conseguir, y muchos juegos fracasan precisamente por la falta de uno de
-los dos elementos en determinadas fases del juego.
+    Como hemos dicho anteriormente, las dos cosas no son fáciles de
+    conseguir, y muchos juegos fracasan precisamente por la falta de uno de
+    los dos elementos en determinadas fases del juego.
 
 -   **Aptitudes artísticas**. El diseñador de niveles no modela ni texturiza los elementos del
 escenario, pero a su vez es el encargado de ponerlos en él. Por lo
@@ -446,6 +446,8 @@ nuestro personaje y con los enemigos, y finalmente, de los tamaños
 reales del mapa.
 
 Imagen 19.
+
+![Fuente: http://www.gamasutra.com/db_area/images/blog/225061/exemple.jpg]
 
 En este ejemplo, vemos cómo podemos representar una silla en el
 escenario (no hace falta detallarla; con saber el tamaño que ocupará es
