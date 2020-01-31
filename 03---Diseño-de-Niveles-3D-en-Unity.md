@@ -2,32 +2,32 @@
 ------
 
 -   **[Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac15)**
--   **1.[Configuración del proyecto](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5)**
-    -   1.1.[Software utilizado](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5b3)
-    -   1.2.[Importando Survival Shooter](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5b4)
--   **2.[Diseño de nivel](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7)**
-    -   2.1.[*The UOC Gauntlet*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b3)
-    -   2.2.[Creando nuestra escena de trabajo (*whitebox*)](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b4)
-    -   2.3.[Modificando la cámara](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b5)
-    -   2.4.[Colocación de enemigos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b6)
-    -   2.5.[Enemigos más variados](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b7)
--   **3.[*Triggers* y eventos de *scripting*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9)**
-    -   3.1.[Puertas interactivas](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b3)
-    -   3.2.[Creando llaves](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b4)
-    -   3.3.[*Power-ups* de salud](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b5)
-    -   3.4.[Emboscadas enemigas](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b6)
-    -   3.5.[Carga de niveles](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b7)
--   **4.[Conclusiones y notas sobre el Mundo Real™](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac11)**
--   **5.[Soluciones a los retos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13)**
-    -   5.1.[Reto 01](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b3)
-    -   5.2.[Reto 02](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b4)
-    -   5.3.[Reto 03](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b5)
-    -   5.4.[Reto 04](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b6)
-    -   5.5.[Reto 05](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b7)
-    -   5.6.[Reto 06](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b8)
-    -   5.7.[Reto 07](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b9)
+-   **1. [Configuración del proyecto](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5)**
+    -   1.1. [Software utilizado](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5b3)
+    -   1.2. [Importación de Survival Shooter](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab5b4)
+-   **2. [Diseño de nivel](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7)**
+    -   2.1. [*The UOC Gauntlet*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b3)
+    -   2.2. [Creación de nuestra escena de trabajo (*whitebox*)](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b4)
+    -   2.3. [Modificación de la cámara](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b5)
+    -   2.4. [Colocación de enemigos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b6)
+    -   2.5. [Enemigos más variados](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab7b7)
+-   **3. [*Triggers* y eventos de *scripting*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9)**
+    -   3.1. [Puertas interactivas](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b3)
+    -   3.2. [Creación de llaves](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b4)
+    -   3.3. [*Power-ups* de salud](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b5)
+    -   3.4. [Emboscadas enemigas](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b6)
+    -   3.5. [Carga de niveles](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aab9b7)
+-   **4. [Conclusiones y notas sobre el Mundo Real™](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac11)**
+-   **5. [Soluciones a los retos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13)**
+    -   5.1. [Reto 01](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b3)
+    -   5.2. [Reto 02](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b4)
+    -   5.3. [Reto 03](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b5)
+    -   5.4. [Reto 04](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b6)
+    -   5.5. [Reto 05](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b7)
+    -   5.6. [Reto 06](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b8)
+    -   5.7. [Reto 07](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b9)
 
-Introducción
+###Introducción
 
 Diseñar un nivel o escenario para un juego 2D es una tarea relativamente
 fácil; una simple cuadrícula de una libreta puede servir como
