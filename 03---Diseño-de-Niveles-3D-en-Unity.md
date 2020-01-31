@@ -1,3 +1,5 @@
+**PID_00270549**
+
 Índice
 ------
 
@@ -27,7 +29,7 @@
     -   5.6. [Reto 06](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b8)
     -   5.7. [Reto 07](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/PID_00247900.html#w31aac13b9)
 
-###Introducción
+### Introducción
 
 Diseñar un nivel o escenario para un juego 2D es una tarea relativamente
 fácil; una simple cuadrícula de una libreta puede servir como
