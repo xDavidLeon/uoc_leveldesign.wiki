@@ -2,21 +2,21 @@
 ------
 
 -   **[Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac15)**
--   **1.[Herramientas de *modding* de *Dota 2*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5)**
-    -   1.1.[Estructura](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b3)
-    -   1.2.[Configuración del proyecto](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b4)
-    -   1.3.[Utilizando la plantilla Barebones](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b5)
--   **2.[Aprendiendo Hammer](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7)**
-    -   2.1.[Tile Editor](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7b3)
+-   **1. [Herramientas de *modding* de *Dota 2*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5)**
+    -   1.1. [Estructura](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b3)
+    -   1.2. [Configuración del proyecto](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b4)
+    -   1.3. [Utilizando la plantilla Barebones](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b5)
+-   **2. [Aprendiendo Hammer](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7)**
+    -   2.1. [Tile Editor](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7b3)
 -   **3.[Entidades y *scripting*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9)**
-    -   3.1.[Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b3)
-    -   3.2.[*Scripting* mediante KeyValue](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b4)
-    -   3.3.[*Scripting* con Lua](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b5)
--   **4.[Diseño de un mapa jugable](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac11)**
-    -   4.1.[Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac11b3)
--   **5.[Soluciones a los retos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13)**
-    -   5.1.[Reto 01](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13b3)
-    -   5.2.[Reto 02](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13b4)
+    -   3.1. [Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b3)
+    -   3.2. [*Scripting* mediante KeyValue](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b4)
+    -   3.3. [*Scripting* con Lua](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b5)
+-   **4. [Diseño de un mapa jugable](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac11)**
+    -   4.1. [Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac11b3)
+-   **5. [Soluciones a los retos](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13)**
+    -   5.1. [Reto 01](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13b3)
+    -   5.2. [Reto 02](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac13b4)
 
 ### Introducción
 
