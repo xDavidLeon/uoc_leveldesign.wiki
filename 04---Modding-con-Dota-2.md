@@ -2,13 +2,13 @@
 ------
 
 -   **[Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aac15)**
--   **1. [Herramientas de *modding* de *Dota 2*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5)**
+-   **1. [Herramientas de *modding* de Dota 2](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5)**
     -   1.1. [Estructura](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b3)
     -   1.2. [Configuración del proyecto](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b4)
-    -   1.3. [Utilizando la plantilla Barebones](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b5)
--   **2. [Aprendiendo Hammer](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7)**
+    -   1.3. [Utilizamos la plantilla Barebones](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab5b5)
+-   **2. [Aprendemos Hammer](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7)**
     -   2.1. [Tile Editor](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab7b3)
--   **3.[Entidades y *scripting*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9)**
+-   **3. [Entidades y *scripting*](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9)**
     -   3.1. [Introducción](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b3)
     -   3.2. [*Scripting* mediante KeyValue](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b4)
     -   3.3. [*Scripting* con Lua](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/PID_00247902.html#w31aab9b5)
@@ -111,7 +111,7 @@ Imagen 3.
 
 ![Imagen 3.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247902/html5/img/pid_00247902_003.jpg)
 
-***Dota 2***
+**Dota 2**
 
 Defense of the Ancients (Dota) fue un *mod* de Warcraft 3 que convertía
 el juego de estrategia en tiempo real (RTS) en un tipo de juego
@@ -132,7 +132,7 @@ Imagen 4.
 Dota fue el precursor del género, League of Legends lo llevó al público
 general, y Valve desarrolló Dota 2 como su apuesta para intentar
 desarrollar el MOBA más popular. Como baza principal, comparado con sus
-competidores, *Dota 2* incluye una serie de herramientas para permitir a
+competidores, Dota 2 incluye una serie de herramientas para permitir a
 sus jugadores crear modificaciones y nuevos mapas y tipos de juego para
 Dota 2. Además, utiliza Steam Workshop como nexo de unión entre
 creadores y jugadores.
@@ -182,7 +182,7 @@ pasos:
     Las herramientas de *modding* se empezarán a instalar.
 
 
-#### 1.3.Utilizando la plantilla Barebones
+#### 1.3. Utilizamos la plantilla Barebones
 
 
 [Barebones](https://github.com/bmddota/barebones) es una plantilla
@@ -399,7 +399,7 @@ herramientas de edición y poder plasmar nuestro diseño de nivel de un
 boceto en papel a Hammer, intentando transmitir nuestras decisiones de
 diseño de juego.
 
-Presionando F9, podemos montar el nivel y jugarlo en el propio *Dota 2*
+Presionando F9, podemos montar el nivel y jugarlo en el propio Dota 2
 con un personaje jugable. Podemos seguir haciendo modificaciones en el
 nivel hasta que encontremos un diseño que nos convenza.
 
@@ -426,7 +426,7 @@ necesitaremos utilizar las herramientas de *scripting*.
 El *scripting* en Dota 2 se divide en *scripting* con Lua y *scripting*
 con parejas de datos del tipo KeyValue. Cualquier editor de texto, como
 Visual Studio Code, Notepad++ o Sublime Text, nos sirve para trabajar
-con *scripting* de *Dota 2*.
+con *scripting* de Dota 2.
 
 Primero de todo, necesitaremos ir a la carpeta *scripts* de nuestro
 *add-on*. Recordemos que estamos utilizando Barebones como plantilla, de
@@ -454,7 +454,7 @@ su inventario.
 y criaturas.
 
 ● npc\_abilities\_override.txt. Incluye versiones «modificadas» de
-habilidades e ítems ya existentes en *Dota 2*.
+habilidades e ítems ya existentes en Dota 2.
 
 ● herolist.txt. Es la lista de héroes disponibles para escoger en
 nuestro *mod*.
@@ -470,8 +470,8 @@ con Lua, del que hablaremos más adelante.
 #### 3.2. *Scripting* mediante KeyValue
 
 Es extremadamente recomendable descargar Sublime Text y luego utilizar
-el siguiente *plug-in* para tener autocompletado de *scripting* de *Dota
-2* dentro del editor de Sublime Text:
+el siguiente *plug-in* para tener autocompletado de *scripting* de Dota
+2 dentro del editor de Sublime Text:
 
 <https://github.com/bhargavrpatel/dota_kv#installation>
 
@@ -582,7 +582,7 @@ misma sesión de juego.
 Todos los *scripts* en Lua se colocan en la carpeta *scripts \>
 vscripts*.
 
-La utilización de *scripts* con Lua en *Dota 2* tiene las siguientes
+La utilización de *scripts* con Lua en Dota 2 tiene las siguientes
 funciones:
 
 1.  Definir la lógica de juego.
@@ -636,7 +636,7 @@ Podemos eliminar la acción Damage que había definida, ya que la nueva acción 
 Pese a todo lo que hemos aprendido de creación de mapas y *scripting*,
 nos falta llegar al paso esencial de ponerlo en práctica.
 
-Vamos a crear nuestro propio nivel jugable para *Dota 2*. Este mapa
+Vamos a crear nuestro propio nivel jugable para Dota 2. Este mapa
 enfrentará a dos jugadores en un solo carril o *lane*, las bases y una
 torre por equipo.
 
@@ -646,7 +646,7 @@ anteriormente.
 En el Outliner (a la derecha), seleccionamos todos los objetos Entity y
 los eliminamos. Nos aseguramos de eliminar cualquier entidad de
 player\_start o parecida. Para que el *mod* utilice las «reglas» de
-*Dota*, debe haber una entidad llamada ent\_dota\_game\_events. Si no la
+Dota, debe haber una entidad llamada ent\_dota\_game\_events. Si no la
 hay, buscadla en Prefabs y arrastradla a la escena.
 
 Abajo, en Prefabs, cogemos basic\_entities\_dire.vmap y lo arrastramos a
@@ -762,7 +762,7 @@ definir la ruta de los *mobs* de dicha facción. El info\_target tendrá
 un Name = npc\_dota\_spawner\_bad\_mid\_staging.
 
 Con F9 podemos compilar y ejecutar nuestro mapa. Por fin tenemos nuestro
-propio *mod* de *Dota 2* listo para jugar y compartir con el mundo.
+propio *mod* de Dota 2 listo para jugar y compartir con el mundo.
 
 Para más información y detalles, la wiki oficial ofrece toda la
 información necesaria:
