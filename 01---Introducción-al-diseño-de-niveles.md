@@ -48,7 +48,7 @@ diseñador de niveles. Él es el encargado de poner todos los elementos
 necesarios en un orden correcto para que el nivel sea
 completamente** jugable y divertido**.
 
-Un** nivel perfecto** para un diseñador de niveles podría ser aquel en
+Un **nivel perfecto** para un diseñador de niveles podría ser aquel en
 el que **no hace falta explicar nada al jugador**, que va descubriendo
 por sí solo todos los elementos de *gameplay* del juego y los elementos
 con los que puede interactuar. Y al final del nivel, al jugador le ha
