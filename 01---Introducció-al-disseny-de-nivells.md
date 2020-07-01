@@ -10,8 +10,7 @@
     -   2.1. [Personatge principal](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab7b5)
 
     -   2.2. [Enemics](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab7b6)
-    -   2.3. [L'escenari]
-(http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab7b7)
+    -   2.3. [L'escenari](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab7b7)
 
 -   **3. [Concepció d\'un esbós](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab9)**
 
