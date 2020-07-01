@@ -85,7 +85,7 @@ utilitzat el programari anteriorment descrit en un entorn amb Windows
 10. És totalment plausible reproduir aquest mòdul en US X o Linux, i
 utilitzant altres eines per a l'edició de codi o control de versions.
 
-###1.2. Importació del Survival Shooter
+### 1.2. Importació del Survival Shooter
 
 El primer que cal fer és crear un nou projecte de Unity en alguna
 carpeta del nostre ordinador. En el nostre cas, hem anomenat el projecte
@@ -105,7 +105,7 @@ mitjançant el *play* a l\'escena \_Complete-Game.
 
 Imatge 3.
 
-![Imatge 3.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/img/pid_00247900_003.jpg)
+![Imagen 3.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/img/pid_00247900_003.jpg)
 
 Si analitzem Hierarchy, veiem el següent:
 
