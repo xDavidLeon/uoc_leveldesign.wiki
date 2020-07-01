@@ -90,7 +90,7 @@ utilizado el software anteriormente descrito en un entorno con Windows
 utilizando otras herramientas para edición de código o control de
 versiones.
 
-###1.2. Importación de Survival Shooter
+### 1.2. Importación de Survival Shooter
 
 Lo primero de todo es crear un nuevo proyecto de Unity en alguna carpeta
 de nuestro ordenador. En nuestro caso, hemos llamado al proyecto
