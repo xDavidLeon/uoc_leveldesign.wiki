@@ -574,7 +574,7 @@ que decidir cómo empezar el nivel inicial del videojuego, qué cosas del
 *gameplay* vamos a enseñar y qué ritmo hemos de darle a este primer
 nivel.
 
-Hay que pensar que**la primera impresión que tiene el jugador a los
+Hay que pensar que **la primera impresión que tiene el jugador a los
 mandos del videojuego es sumamente importante**. En juegos de móvil
 gratuitos, el tiempo que un jugador puede pasar desde que inicia el
 juego hasta que lo desinstala porque no le ha gustado no llega ni a un
