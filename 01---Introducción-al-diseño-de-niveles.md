@@ -46,7 +46,7 @@ juego y no pudiéramos cogerlo? ¿O, peor aún, si no hubiera una salida y
 no pudiéramos avanzar? Todas estas preguntas tienen su respuesta en el
 diseñador de niveles. Él es el encargado de poner todos los elementos
 necesarios en un orden correcto para que el nivel sea
-completamente** jugable y divertido**.
+completamente **jugable y divertido**.
 
 Un **nivel perfecto** para un diseñador de niveles podría ser aquel en
 el que **no hace falta explicar nada al jugador**, que va descubriendo
@@ -146,7 +146,7 @@ siempre debe tener en cuenta otros aspectos importantes que no vienen
 determinados por los conocimientos del diseñador, sino por el nivel o el
 videojuego que estemos desarrollando.
 
-Antes de ponernos a diseñar el nivel, hemos de saber a qué** plataforma
+Antes de ponernos a diseñar el nivel, hemos de saber a qué **plataforma
 va dirigido el juego** para conocer las limitaciones técnicas a las
 cuales deberemos enfrentarnos. Y hablamos de enfrentamiento porque,
 realmente, conseguir que un nivel luzca lo máximo posible dentro de las
@@ -171,7 +171,7 @@ hemos detectado previamente. Hay que pasar tiempo jugando y rejugando en
 un nivel hasta dejarlo pulido al máximo.
 
 Y la persona que testea el nivel no ha de ser siempre la misma persona
-encargada, o no ha de ser siempre uno mismo, sino que** lo han de probar
+encargada, o no ha de ser siempre uno mismo, sino que **lo han de probar
 varias personas**; si puede ser, que no hayan tenido ningún contacto con
 el juego y, mejor aún, si no saben absolutamente nada de él. ¿Por qué?
 Porque es más que probable que encuentren pequeños o grandes *bugs* en
@@ -217,7 +217,7 @@ el suelo, disparar con un arma de fuego, con un arco, etc. Todo esto
 debemos tenerlo muy claro antes de ni siquiera ponernos a esbozar
 nuestro nivel a papel y lápiz.
 
-Sin todos estos conocimientos previos de las** habilidades de nuestro
+Sin todos estos conocimientos previos de las **habilidades de nuestro
 personaje**, estaríamos haciendo un diseño de nivel totalmente a ciegas.
 No podemos plantear un nivel pensando que podemos disparar a un enemigo
 con un arma de fuego y después que nuestro personaje solamente pueda
@@ -475,7 +475,7 @@ proceso de creación de un nivel.
 
 En el primer punto comentábamos una frase:
 
-> «Un** nivel perfecto** para un diseñador de niveles podría ser aquel
+> «Un **nivel perfecto** para un diseñador de niveles podría ser aquel
 > en el que **no hace falta explicar nada al jugador**, que va
 > descubriendo por sí solo todos los elementos de *gameplay* del juego y
 > los elementos con los que puede interactuar, y además logra que el
