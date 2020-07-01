@@ -14,7 +14,7 @@
 
 -   **3. [Concepció d\'un esbós](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aab9)**
 
--   **4. [Primer esborrany del nivell amb caixes](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aac11)**
+-   **4. [Primer esbós del nivell amb caixes](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aac11)**
 
     -   4.1. [Per què no afegim detalls en aquesta fase?](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/PID_00247898.html#w31aac11c10)
 
@@ -407,7 +407,7 @@ Imatge 17. Mapa d\'Hyrule, on podem descobrir-hi alguns dels secrets.
 
 Font: <https://www.nintendo.co.uk/News/2016/December/Take-a-look-behind-the-scenes-with-design-documents-from-The-Legend-of-Zelda--1169414.html>
 
-### 4. Primer esborrany del nivell amb caixes
+### 4. Primer esbós del nivell amb caixes
 
 Sabem totes les característiques del nostre personatge principal, dels
 enemics i de l\'entorn gràcies a l\'esbós que hem fet amb llapis i
