@@ -219,7 +219,7 @@ cuatro *floors* bordeados por una hilera de muros como límite de nivel.
 Recordemos algunos atajos del teclado útiles para colocar *props* en el
 escenario:
 
--   Q: mover cámara.
+-   Q: mover la cámara.
 
 -   W: herramienta de traslación.
 
