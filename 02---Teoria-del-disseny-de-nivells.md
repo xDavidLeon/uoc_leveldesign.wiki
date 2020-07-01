@@ -87,6 +87,7 @@ accident entre dos cotxes que no ens deixa anar per aquest carrer i hem
 de seguir endavant.
 
 Imatge 3.The Last of Us
+
 ![Font: https://www.youtube.com/watch?v=E4RZqHnU624](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_003.jpg)
 
 Font: <https://www.youtube.com/watch?v=E4RZqHnU624>
