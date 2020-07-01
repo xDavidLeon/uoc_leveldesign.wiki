@@ -67,7 +67,7 @@ Les solucions als reptes són a l\'últim apartat.
 
 #### 1.1. Programari utilitzat
 
-Per a realitzar aquest mòdul, utilitzarem el següent programari:
+Per a realitzar aquest mòdul, utilitzarem el programari següent:
 
 -   **Unity 5.6.0**. Una versió anterior també ens servirà, encara que
     potser alguns elements d\'interfície i codi dels exemples poden
@@ -524,7 +524,7 @@ A fi de facilitar-nos la tasca en veure on apareixeran els enemics,
 utilitzem la funció OnDrawGizmos per mostrar un *gizmo* en forma
 d\'esfera a l\'escena per cada punt de *spawn* creat.
 
-La següent captura de pantalla mostra un exemple de TriggerEnemySpawn
+La captura de pantalla següent mostra un exemple de TriggerEnemySpawn
 amb dos grups EnemySpawn:
 
 Imatge 19.
@@ -608,7 +608,7 @@ Dit això, en el món real cada equip té la seva pròpia metodologia per a
 dissenyar nivells, adaptada a l\'equip de treball i al tipus de joc.
 
 Per posar un exemple de cas d\'ús real, en l\'estudi on treballa
-l\'autor d\'aquest material tenen el següent *pipeline* per al procés de
+l\'autor d\'aquest material tenen el *pipeline* següent per al procés de
 creació de nivells:
 
 Imatge 21.
