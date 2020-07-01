@@ -88,6 +88,7 @@ un accidente entre dos coches que no nos deja tirar por esa calle y
 debemos seguir adelante.
 
 Imagen 3.The Last of Us
+
 ![Fuente: https://www.youtube.com/watch?v=E4RZqHnU624](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_003.jpg)
 
 Fuente: <https://www.youtube.com/watch?v=E4RZqHnU624>
