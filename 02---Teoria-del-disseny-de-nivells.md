@@ -132,11 +132,11 @@ sortints als quals el protagonista pot aferrar-se, i en el segon,
 Mirror's Edge, el cas és més clar: el color vermell indica el camí que
 cal seguir.
 
-Imatge 5.Uncharted 3. La traïció de Drake
+Imatge 5. Uncharted 3. La traïció de Drake
 
 ![Imatge 5. Uncharted 3. La traïció de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_005.jpg)
 
-Imagen 6. Mirror's Edge
+Imatge 6. Mirror's Edge
 
 ![Imatge 6. Mirror's Edge](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_006.jpg)
 
@@ -361,7 +361,7 @@ nivell i donar al jugador nous reptes als quals enfrontar-se amb un
 mateix tipus d\'obstacle.
 
 Els grans jocs actuals, als quals juguen moltíssimes persones, des del
-Candy Crush o el Clash Royale fins al Call of Duty, per exemple*,* han
+Candy Crush o el Clash Royale fins al Call of Duty, per exemple, han
 aconseguit un equilibri perfecte entre el desafiament i la frustració
 dels jugadors. Són jocs *a priori* per a tots els públics, ja que la
 corba de dificultat està molt ben assolida (poden jugar-hi jugadors
