@@ -53,7 +53,7 @@ poguéssim agafar-lo? O, pitjor encara, si no hi hagués una sortida i no
 poguéssim avançar? Totes aquestes preguntes tenen la seva resposta en el
 dissenyador de nivells, que és l\'encarregat de posar tots els elements
 necessaris en un ordre correcte perquè el nivell sigui
-completament** jugable i divertit**.
+completament **jugable i divertit**.
 
 Un **nivell perfecte** per a un dissenyador de nivells podria ser aquell
 en què **no fa falta explicar res al jugador**, que va descobrint per si
@@ -162,7 +162,7 @@ determinats pels coneixements del dissenyador, sinó pel nivell o el
 videojoc que estiguem desenvolupant.
 
 Abans de posar-nos a dissenyar el nivell, hem de saber a
-quina** plataforma va dirigit el joc** per conèixer les limitacions
+quina **plataforma va dirigit el joc** per conèixer les limitacions
 tècniques a les quals haurem d\'enfrontar-nos. I parlem d\'enfrontament
 perquè, realment, aconseguir que un nivell llueixi tant com sigui
 possible dins de les limitacions de la plataforma a la qual va dirigit
@@ -186,7 +186,7 @@ no hem detectat prèviament. Cal passar temps jugant i rejugant en un
 nivell fins a deixar-lo ben polit.
 
 I la persona que comprova el nivell no ha de ser sempre la mateixa, sinó
-que** l'han de provar diverses persones** i, si pot ser, que no hagin
+que **l'han de provar diverses persones** i, si pot ser, que no hagin
 tingut cap contacte amb el joc i, encara millor, si no en saben
 absolutament res. Per què? Perquè és més que probable que trobin petits
 o grans *bugs* en el joc que a nosaltres se\'ns escapen. Hem jugat
@@ -229,7 +229,7 @@ pel terra, disparar amb un arma de foc, amb un arc, etc. Tot això hem de
 tenir-ho molt clar abans de posar-nos a esbossar el nostre nivell amb
 paper i llapis.
 
-Sense tots aquests coneixements previs de les** habilitats del nostre
+Sense tots aquests coneixements previs de les **habilitats del nostre
 personatge**, estaríem fent un disseny de nivell totalment a cegues. No
 podem plantejar un nivell pensant que podem disparar a un enemic amb un
 arma de foc i després que el nostre personatge només pugui agafar una
@@ -481,7 +481,7 @@ nivell.
 
 En el primer punt comentàvem una frase:
 
-> «Un** nivell perfecte** per a un dissenyador de nivells podria ser
+> «Un **nivell perfecte** per a un dissenyador de nivells podria ser
 > aquell en el qual **no fa falta explicar res al jugador**, que va
 > descobrint per si mateix tots els elements de *gameplay* del joc i els
 > elements amb els quals pot interactuar, i a més fa que l\'usuari es
