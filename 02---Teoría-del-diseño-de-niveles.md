@@ -134,7 +134,7 @@ claramente los salientes a los que el protagonista puede agarrarse, y en
 el segundo, Mirror's Edge, el caso es más claro: el color rojo indica el
 camino que hay que seguir.
 
-Imagen 5.Uncharted 3. La traición de Drake
+Imagen 5. Uncharted 3. La traición de Drake
 
 ![Imagen 5. Uncharted 3. La traición de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_005.jpg)
 
@@ -371,7 +371,7 @@ dificultad del nivel y dar al jugador nuevos retos a los que enfrentarse
 con un mismo tipo de obstáculo.
 
 Los grandes juegos actuales, a los que juegan muchísimas personas, desde
-Candy Crush o Clash Royale hasta Call of Duty, por ejemplo*,* han
+Candy Crush o Clash Royale hasta Call of Duty, por ejemplo, han
 logrado un equilibrio perfecto entre el desafío y la frustración de los
 jugadores. Son juegos *a priori* para todos los públicos, ya que la
 curva de dificultad está muy bien lograda (pueden jugar a ellos
