@@ -560,7 +560,7 @@ Imatge 26.
 
 Imatge 27.
 
-![Imatge 27.]http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_028.jpg)
+![Imatge 27.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_028.jpg)
 
 -   **L\'interrogant**. Segurament amb anterioritat hem descobert que el
     nostre personatge ha de saltar per no morir amb l\'enemic.
