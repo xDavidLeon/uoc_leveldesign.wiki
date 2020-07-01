@@ -475,7 +475,7 @@ parany, un puzle, etc. En tots haurem d\'incorporar zones de descans
 perquè el jugador pugui respirar un moment i agafar aire per al següent
 desafiament.
 
-A continuació, presentem la **gràfica 1**, en la qual podem veure un
+A continuació, presentem el **gràfic 1**, en el qual podem veure un
 exemple del que podria ser una **zona de desafiament** del nostre
 nivell.
 
@@ -495,9 +495,9 @@ nivell.
     d\'anar augmentant de dificultat a mesura que el jugador vagi
     progressant en el joc.
 
-Gràfica 1.
+Gràfic 1.
 
-![Gràfica 1.](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_019.gif)
+![Gràfic 1.](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_019.gif)
 
 #### 4.1. Punts de control o *checkpoints*
 
