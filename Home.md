@@ -29,5 +29,3 @@ Ninguna parte de esta publicación, incluido el diseño general y la cubierta, p
 Cap part d'aquesta publicació, inclòs el disseny general i la coberta, pot ser copiada, reproduïda, emmagatzemada o transmesa de cap manera, ni per cap mitjà, sigui aquest elèctric, químic, mecànic, òptic, enregistrament, fotocòpia, o qualsevol altre, sense la prèvia autorització escrita dels titulars del copyright.
 
 ![](http://cv.uoc.edu/daisy/Materials/img/uoc_masterbrand.png)
-
-* * * * *
