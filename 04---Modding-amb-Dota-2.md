@@ -241,10 +241,7 @@ començar a treballar.
 
 #### 2.1. Tile Editor
 
-Hammer compta amb diversos tipus d\'eines. Principalment són les
-següents:
-
-Hammer compta amb diversos tipus d\'eines. Principalment són les
+Hammer disposa de diversos tipus d\'eines. Principalment són les
 següents:
 
 1.  Eines de creació i disseny del terreny. En aquesta unitat, ens
