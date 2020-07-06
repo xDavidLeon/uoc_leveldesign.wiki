@@ -247,9 +247,6 @@ trabajar.
 
 Hammer cuenta con varios tipos de herramientas. Principalmente son las siguientes:
 
-Hammer cuenta con varios tipos de herramientas. Principalmente son las
-siguientes:
-
 1.  Herramientas de creación y diseño del terreno. En esta unidad, nos
     centraremos en Tile Editor.
 
