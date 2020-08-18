@@ -77,7 +77,7 @@ Per a realitzar aquest mòdul, utilitzarem el programari següent:
     amb Unity. MonoDevelop o XCode també haurien de servir.
 
 -   **SourceTree (opcional)**. Sempre recomanem crear un repositori de
-    GIT para tots els projectes que fem. SourceTree és una interfície
+    GIT per a tots els projectes que fem. SourceTree és una interfície
     gratuïta per gestionar els nostres repositoris de GitHub o similars.
 
 Els exemples i les captures de pantalla inclosos en aquest mòdul han
@@ -687,7 +687,7 @@ Imatge 28.
 ![Imatge 28.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247900/html5/img/pid_00247900_027-1.jpg)
 
 Es crida la funció OnTriggerEnter cada vegada que un objecte amb *rigid
-bodiy* o *character controller* entra dins del volum del *trigger*. En
+body* o *character controller* entra dins del volum del *trigger*. En
 el nostre *script*, comprovem que l\'objecte que ha entrat és el
 jugador, i després desactivem tots els *game objects* objectiu.
 
