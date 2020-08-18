@@ -49,7 +49,7 @@ Es importante vigilar la iluminación de nuestro nivel, porque una zona
 mal iluminada puede despistar a los jugadores.
 
 En las siguientes imágenes de dos videojuegos de la empresa Naughty Dog,
-Uncharted 3. La traición de DrakeyThe Last of Us, vemos perfectamente
+Uncharted 3. La traición de DrakeyThe y Last of Us, vemos perfectamente
 cómo se utiliza la luz para señalar al jugador el camino que debe
 seguir. De hecho, estos dos videojuegos, que no dejan de ser aventuras
 lineales, se caracterizan por la ausencia de sofisticados elementos de
@@ -129,7 +129,7 @@ ayude al jugador a identificar de forma rápida el camino que hay que
 seguir).
 
 En las siguientes imágenes de los videojuegos Uncharted 3. La traición
-de Drakey Mirror's Edge, vemos cómo, en el primero, contrastan
+de Drakey y Mirror's Edge, vemos cómo, en el primero, contrastan
 claramente los salientes a los que el protagonista puede agarrarse, y en
 el segundo, Mirror's Edge, el caso es más claro: el color rojo indica el
 camino que hay que seguir.
@@ -151,7 +151,7 @@ recolectar algún objeto durante una partida, sobre todo en juegos de
 plataformas.
 
 En juegos como los de Mario, Sonic, Donkey Kong, etc., o más actuales,
-como Subway Surfersy Soccer Runner, y sobre todo en juegos de móvil
+como Subway Surfers y Soccer Runner, y sobre todo en juegos de móvil
 *free to play* (gratis con micropagos integrados), recoger monedas nos
 da la opción, por ejemplo, de conseguir nuevos elementos para
 personalizar a nuestro protagonista, desbloquear objetos o personajes,
@@ -378,7 +378,7 @@ curva de dificultad está muy bien lograda (pueden jugar a ellos
 jugadores novatos y posteriormente volverse más exigentes para jugadores
 expertos).
 
-Sin embargo, también existen algunos juegos, como Super Meat Boyo la
+Sin embargo, también existen algunos juegos, como Super Meat Boy la
 saga Dark Souls, cuya dificultad es realmente alta, y tanto uno como
 otro cuentan con una gran masa de seguidores detrás.
 
@@ -470,7 +470,7 @@ disparando, sin descansar en ningún momento? ¿O si en un juego como
 Uncharted todas las situaciones fueran de acertijos, sin ningún enemigo
 al que enfrentaros?
 
-Evidentemente, hay juegos de un género que son más repetitivos que
+Evidentemente, hay géneros de juegos que son más repetitivos que
 otros. Pero si todo el rato hacemos lo mismo, por muy divertido que sea
 al comienzo, el juego nos acabará cansando y desearemos que termine
 pronto.
