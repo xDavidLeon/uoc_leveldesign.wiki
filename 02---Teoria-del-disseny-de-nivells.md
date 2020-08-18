@@ -126,15 +126,14 @@ paret de pedra grisa, haurem de pintar aquests elements d\'un color que
 contrasti amb la pedra grisa (per exemple, un to més groc que ajudi al
 jugador a identificar de manera ràpida el camí que cal seguir).
 
-En les següents imatges dels videojocs Uncharted 3. La traïció de Drakey
-Mirror's Edge, veiem com, en el primer, contrasten clarament els
+En les següents imatges dels videojocs Uncharted 3. La traición de Drake i Mirror's Edge, veiem com, en el primer, contrasten clarament els
 sortints als quals el protagonista pot aferrar-se, i en el segon,
 Mirror's Edge, el cas és més clar: el color vermell indica el camí que
 cal seguir.
 
-Imatge 5. Uncharted 3. La traïció de Drake
+Imatge 5. Uncharted 3. La traición de Drake
 
-![Imatge 5. Uncharted 3. La traïció de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_005.jpg)
+![Imatge 5. Uncharted 3. La traición de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_005.jpg)
 
 Imatge 6. Mirror's Edge
 
