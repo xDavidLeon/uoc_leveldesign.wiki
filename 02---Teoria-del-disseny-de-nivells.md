@@ -48,7 +48,7 @@ hi ha res.
 una zona mal il·luminada pot despistar els jugadors.
 
 En les següents imatges de dos videojocs de l\'empresa Naughty Dog,
-Uncharted 3. La traïció de DrakeyThe Last of Us, veiem perfectament com
+Uncharted 3. La traición de Drake i The Last of Us, veiem perfectament com
 s\'utilitza la llum per assenyalar al jugador el camí que ha de seguir.
 De fet, aquests dos videojocs, que no deixen de ser aventures lineals,
 es caracteritzen per l\'absència d'elements sofisticats de navegació,
@@ -56,9 +56,9 @@ que sí podem veure en altres jocs lineals. I ho aconsegueixen jugant amb
 l\'ambientació, les llums, els colors i les composicions de l\'escena,
 que més endavant també veurem.
 
-Imatge 1. Uncharted 3. La traïció de Drake
+Imatge 1. Uncharted 3. La traición de Drake
 
-![Imatge 1. Uncharted 3. La traïció de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_001.jpg)
+![Imatge 1. Uncharted 3. La traición de Drake](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_001.jpg)
 
 Imatge 2. The Last of Us
 
