@@ -147,7 +147,7 @@ Ho tenim tan assimilat que fins i tot pot ser estrany no recollir algun
 objecte durant una partida, sobretot en jocs de plataformes.
 
 En jocs com els de Mario, Sonic, Donkey Kong, etc., o en altres de més
-actuals, com Subway Surfersy Soccer Runner, i sobretot en jocs de mòbil
+actuals, com Subway Surfersy i Soccer Runner, i sobretot en jocs de mòbil
 *free to play* (gratuïts amb micropagaments integrats), recollir monedes
 ens dona l\'opció, per exemple, d\'aconseguir nous elements per
 personalitzar el nostre protagonista, desbloquejar objectes o
@@ -202,12 +202,12 @@ vagi d\'una manera més artificial, que no està del tot integrada al
 nivell.
 
 A la següent imatge, veiem com en aquesta persecució del videojoc
-Uncharted 3. La traïció de Drake, la càmera se situa als peus del
+Uncharted 3. La traición de Drake, la càmera se situa als peus del
 personatge amb una inclinació cap amunt. A més, com també hem comentat
 en el primer punt d\'aquest tema, l\'ús de la llum reforça encara més el
 camí que ha de seguir el personatge, que és cap a la finestra.
 
-Imatge 8. Uncharted 3. La traïció de Drake
+Imatge 8. Uncharted 3. La traición de Drake
 
 ![Font: https://www.youtube.com/watch?v=WEg91Fw6s-Q&t=196s](http://materials.cv.uoc.edu/daisy/Materials/PID_00250394/html5/img/pid_00250394_008.jpg)
 
@@ -366,7 +366,7 @@ dels jugadors. Són jocs *a priori* per a tots els públics, ja que la
 corba de dificultat està molt ben assolida (poden jugar-hi jugadors
 novells i posteriorment tornar-se més exigents per a jugadors experts).
 
-No obstant això, també hi ha alguns jocs, com el Super Meat Boyo o la
+No obstant això, també hi ha alguns jocs, com el Super Meat Boy o la
 saga Dark Souls, que tenen una dificultat realment alta, i tant l'un com
 l'altre compten amb una gran massa de seguidors darrere.
 
@@ -457,7 +457,7 @@ disparant, sense descansar en cap moment? O si en un joc com Uncharted
 totes les situacions anessin d\'endevinalles, sense cap enemic al qual
 enfrontar-vos?
 
-Evidentment, hi ha jocs de gènere que són més repetitius que d'altres.
+Evidentment, hi ha gèneres de jocs que són més repetitius que d'altres.
 Però si tota l\'estona fem el mateix, per molt divertit que sigui al
 començament, el joc ens acabarà cansant i desitjarem que acabi ràpid.
 
