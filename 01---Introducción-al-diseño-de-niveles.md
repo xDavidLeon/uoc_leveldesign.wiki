@@ -153,7 +153,7 @@ realmente, conseguir que un nivel luzca lo máximo posible dentro de las
 limitaciones de la plataforma a la que va dirigido no es una tarea
 sencilla.
 
-Esto hace que la **calidad gráfica **del juego pueda resentirse, y será
+Esto hace que la **calidad gráfica** del juego pueda resentirse, y será
 tarea del diseñador de niveles decidir cuáles son los elementos gráficos
 que pone en la escena (que podemos llamar *props*) y cuáles deja fuera
 de ella. Estos *props* pueden ser objetos como casas, árboles, piedras,
@@ -164,7 +164,7 @@ punto de vista visual, pero siempre sin afectar al *framerate* del juego
 ni ralentización de la acción).
 
 Por último, otro aspecto fundamental para el diseñador de niveles
-será **el testeo y la corrección de *bugs ***(errores que se detectan en
+será **el testeo y la corrección de *bugs*** (errores que se detectan en
 el juego). Es tanto o más importante este punto que el diseño del nivel
 en sí mismo, ya que un nivel mal testeado puede tener errores que no
 hemos detectado previamente. Hay que pasar tiempo jugando y rejugando en
