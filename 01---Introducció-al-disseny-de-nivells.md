@@ -160,7 +160,7 @@ perquè, realment, aconseguir que un nivell llueixi tant com sigui
 possible dins de les limitacions de la plataforma a la qual va dirigit
 no és una tasca senzilla.
 
-Això fa que la **qualitat gràfica **del joc pugui ressentir-se'n, i serà
+Això fa que la **qualitat gràfica** del joc pugui ressentir-se'n, i serà
 feina del dissenyador de nivells decidir quins elements gràfics posa a
 l\'escena (que podem anomenar *props*) i quins elements deixa fora.
 Aquests *props* poden ser objectes com cases, arbres, pedres, decoració,
@@ -171,7 +171,7 @@ que el joc es mogui amb fluïdesa, sense cap salt ni alentiment de
 l\'acció).
 
 Finalment, un altre aspecte fonamental per al dissenyador de nivells
-serà **la comprovació i la correcció de *bugs ***(errors que es detecten
+serà **la comprovació i la correcció de *bugs*** (errors que es detecten
 en el joc). És tant o més important aquest punt que el disseny del
 nivell en si mateix, ja que un nivell mal comprovat pot tenir errors que
 no hem detectat prèviament. Cal passar temps jugant i rejugant en un
