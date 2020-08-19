@@ -391,9 +391,9 @@ Imagen 15.
 
 ![Imagen 15.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_016.jpg)
 
-Imagen 16. Estos bocetos son obra de Takashi Tezuka y se pueden comprar con el mapa del juego final.
+Imagen 16. Estos bocetos son obra de Takashi Tezuka y se pueden comparar con el mapa del juego final.
 
-![Imagen 16. Estos bocetos son obra de Takashi Tezuka y se pueden comprar con el mapa del juego final.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_017.jpg)
+![Imagen 16. Estos bocetos son obra de Takashi Tezuka y se pueden comparar con el mapa del juego final.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_017.jpg)
 
 Imagen 17. Mapa de Hyrule, donde podemos descubrir algunos de sus secretos.
 
