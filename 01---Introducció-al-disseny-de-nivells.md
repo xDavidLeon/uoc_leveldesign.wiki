@@ -295,7 +295,7 @@ exactament com posar-los.
 
 Quan ja hem definit els personatges i les habilitats del nostre
 protagonista i els seus enemics, començarem a preguntar-nos per
-l\'escenari i hi interactuaran els personatges.
+l\'escenari i com hi interactuaran els personatges.
 
 Els elements de l\'entorn han d\'ajudar el jugador a poder fer les
 accions que són capaces de fer els nostres personatges, i com veurem més
@@ -389,9 +389,9 @@ Imatge 15.
 
 ![Imatge 15.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_016.jpg)
 
-Imatge 16. Aquests esbossos són obra de Takashi Tezuka i es poden comprar amb el mapa del joc final.
+Imatge 16. Aquests esbossos són obra de Takashi Tezuka i es poden comparar amb el mapa del joc final.
 
-![Imatge 16. Aquests esbossos són obra de Takashi Tezuka i es poden comprar amb el mapa del joc final.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_017.jpg)
+![Imatge 16. Aquests esbossos són obra de Takashi Tezuka i es poden comparar amb el mapa del joc final.](http://materials.cv.uoc.edu/daisy/Materials/PID_00247898/html5/img/pid_00247898_017.jpg)
 
 Imatge 17. Mapa d\'Hyrule, on podem descobrir-hi alguns dels secrets.
 
