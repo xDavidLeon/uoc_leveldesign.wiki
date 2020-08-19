@@ -62,12 +62,12 @@ utilitzarem per crear el nostre propi *mod*.
 
 Els *mods* es poden classificar en:
 
--   **Pegats no oficials**. Els propis fans creen una actualització no
+-   **Actualitzacions no oficials**. Els mateixos fans creen una actualització no
     oficial per arreglar *bugs* del joc, millorar el *gameplay* o
     estendre funcionalitats tècniques (com a suport per a monitors
-    d\'alta resolució). Els pegats no oficials solen ser habituals en
+    d\'alta resolució). Els *mods* no oficials solen ser habituals en
     jocs antics que ja no tenen suport oficial per part del
-    desenvolupador. També hi ha els pegats que simplement actualitzen
+    desenvolupador. També hi ha els *mods* que simplement actualitzen
     contingut del joc per posar-lo al dia, fet molt típic en jocs
     d\'esport, on els jugadors creen *mods* anuals per actualitzar els
     equipaments i la llista de jugadors de cada equip de futbol,
