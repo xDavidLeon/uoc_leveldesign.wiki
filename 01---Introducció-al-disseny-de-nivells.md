@@ -27,17 +27,9 @@
 Si busquem a Viquipèdia què és el disseny de nivells, obtenim aquesta
 descripció:
 
-> «**Disseny de nivells**, **disseny d\'entorns o mapatge del joc** és
-> una disciplina del desenvolupament de videojocs que se centra en la
-> creació dels nivells dels videojocs (llocs, escenaris o missions).
-> Això es fa normalment usant un editor de nivells, una eina de
-> desenvolupament de jocs dissenyada per a la construcció dels nivells;
-> no obstant això, alguns jocs presenten eines d\'edició de nivells
-> incorporades. El disseny de nivells és alhora un procés artístic i
-> tècnic».
->
+> «El disseny de nivells o disseny d'escenaris és una creació de nivells, locals, rondes o missions per a un videojoc. Es realitza amb eines de disseny especials i un programari creat amb el propòsit de construir nivells; no obstant això, alguns videojocs solen incloure eines d'edició».
 > Font:
-> Viquipèdia <https://ca.wikipedia.org/wiki/Disseny_de_nivells>
+> Viquipèdia: <https://ca.wikipedia.org/wiki/Disseny_de_nivells>
 
 Amb aquesta definició, podem tenir una idea clara de la funció principal
 d\'un dissenyador de nivells, que no és una altra que muntar els
