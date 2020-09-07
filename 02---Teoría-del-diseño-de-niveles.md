@@ -49,7 +49,7 @@ Es importante vigilar la iluminación de nuestro nivel, porque una zona
 mal iluminada puede despistar a los jugadores.
 
 En las siguientes imágenes de dos videojuegos de la empresa Naughty Dog,
-Uncharted 3. La traición de DrakeyThe y Last of Us, vemos perfectamente
+Uncharted 3. La traición de Drake y The Last of Us, vemos perfectamente
 cómo se utiliza la luz para señalar al jugador el camino que debe
 seguir. De hecho, estos dos videojuegos, que no dejan de ser aventuras
 lineales, se caracterizan por la ausencia de sofisticados elementos de
